@@ -1,0 +1,1 @@
+Before configuring your custom hotkeys on Elpis, do first kill all of the possible programs that came with your keyboard drivers, like "Mouse and Keyboard Center" or "IType" from Microsoft keyboards. 
